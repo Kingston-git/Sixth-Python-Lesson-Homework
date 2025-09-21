@@ -7,7 +7,6 @@ def analyze_time(n):
 
     print("Total Time Complexity: O(n)\n")
 
-# Test with different inputs
 analyze_time(10)
 analyze_time(20)
 
